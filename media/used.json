@@ -1,0 +1,52 @@
+{
+ "quotes": [
+  {
+   "date": "2026-12-01",
+   "text": "Thirty minutes today beats three hours someday."
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-01",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "Train A leaves a station at 2:15 PM going 48 mph. Train B leaves the same station at 3:00 PM going 60 mph in the same direction. At what time does Train B catch Train A?",
+   "answer": "B) 6:00 PM"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "LACONIC most nearly means:\n\n\"His laconic reply ended the meeting quickly.\"",
+   "answer": "A) Brief and to the point"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "If 3x − 7 = 2(x + 4), what is the value of x² − 10x?",
+   "answer": "A) 75"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Before a long road march, recruits are told to break in new boots for at least two weeks. Stiff, unworn boots are one of the most common causes of blisters, which can keep a recruit out of training for days.\"\n\nWhy should new boots be broken in?",
+   "answer": "B) To prevent blisters that interrupt training"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "Which of the following is a CHEMICAL change?",
+   "answer": "D) Iron rusting"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "21",
+   "subject": "ELECTRONICS INFORMATION",
+   "question": "Two 6-ohm resistors are connected in PARALLEL across a 12-volt battery. What is the total current?",
+   "answer": "C) 4 amps"
+  }
+ ]
+}
