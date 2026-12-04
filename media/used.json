@@ -3,6 +3,10 @@
   {
    "date": "2026-12-01",
    "text": "Thirty minutes today beats three hours someday."
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Every question you practice tonight is one you won't fear on test day."
   }
  ],
  "questions": [
@@ -47,6 +51,48 @@
    "subject": "ELECTRONICS INFORMATION",
    "question": "Two 6-ohm resistors are connected in PARALLEL across a 12-volt battery. What is the total current?",
    "answer": "C) 4 amps"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A store marks a jacket up 40% over its cost, then puts it on sale for 25% off. The sale price is $63. What did the jacket cost the store?",
+   "answer": "C) $60"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "AUSTERE most nearly means:\n\n\"The barracks were austere: bare walls, a cot and a footlocker.\"",
+   "answer": "D) Severe and plain"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "The angles of a triangle are in the ratio 2 : 3 : 4. What is the measure of the LARGEST angle?",
+   "answer": "B) 80°"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Sentries are taught to challenge anyone approaching their post at night, even people they recognize. A familiar face in poor light can be mistaken, and a uniform alone proves nothing about who is wearing it.\"\n\nWhy do sentries challenge people they recognize?",
+   "answer": "D) Looks can't confirm identity at night"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "A toolbox has a mass of 10 kg on Earth. What is its MASS on the Moon, where gravity is about 1/6 as strong?",
+   "answer": "A) 10 kg"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "21",
+   "subject": "AUTO & SHOP INFORMATION",
+   "question": "Which tool is used to measure the GAP on a spark plug?",
+   "answer": "C) Feeler gauge"
   }
  ]
 }
