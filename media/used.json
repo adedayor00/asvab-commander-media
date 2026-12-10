@@ -7,6 +7,10 @@
   {
    "date": "2026-12-04",
    "text": "Every question you practice tonight is one you won't fear on test day."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Ranks are earned one rep at a time. So are scores."
   }
  ],
  "questions": [
@@ -93,6 +97,48 @@
    "subject": "AUTO & SHOP INFORMATION",
    "question": "Which tool is used to measure the GAP on a spark plug?",
    "answer": "C) Feeler gauge"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "8 soldiers can fill 240 sandbags in 3 hours. At the same rate, how many hours will it take 12 soldiers to fill 600 sandbags?",
+   "answer": "B) 5 hours"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "CANDID most nearly means:\n\n\"The sergeant gave a candid assessment of the platoon's performance.\"",
+   "answer": "B) Frank and honest"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "If x² − 5x − 14 = 0 and x > 0, what is the value of x² + x?",
+   "answer": "B) 56"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"During field exercises, soldiers drink water on a schedule instead of waiting until they feel thirsty. By the time thirst appears, the body is often already dehydrated, and performance can drop.\"\n\nWhy do soldiers drink on a schedule?",
+   "answer": "B) Thirst shows up after dehydration has begun"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "Sound travels FASTEST through which of these?",
+   "answer": "C) Steel"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "21",
+   "subject": "MECHANICAL COMPREHENSION",
+   "question": "Gear A has 12 teeth and drives Gear B, which has 36 teeth. If Gear A turns at 90 RPM, how fast does Gear B turn?",
+   "answer": "A) 30 RPM"
   }
  ]
 }
