@@ -11,6 +11,10 @@
   {
    "date": "2026-12-10",
    "text": "Ranks are earned one rep at a time. So are scores."
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Nobody sees the 30 minutes. Everybody sees the score."
   }
  ],
  "questions": [
@@ -139,6 +143,48 @@
    "subject": "MECHANICAL COMPREHENSION",
    "question": "Gear A has 12 teeth and drives Gear B, which has 36 teeth. If Gear A turns at 90 RPM, how fast does Gear B turn?",
    "answer": "A) 30 RPM"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A recruit's average on 4 practice tests is 82. What score does she need on the 5th test to raise her average to 85?",
+   "answer": "D) 97"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "TENACIOUS most nearly means:\n\n\"The tenacious recruit kept retaking the run until she passed.\"",
+   "answer": "B) Persistent"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "The area of a circle is 49π square inches. What is its circumference?",
+   "answer": "B) 14π in"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Military convoys keep a set gap between vehicles. If trucks bunch together, one roadside blast can damage several at once, and a sudden stop can set off a chain of collisions.\"\n\nWhy do convoy vehicles keep a gap?",
+   "answer": "B) To limit damage from one attack or a sudden stop"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "Which of the following is NOT a vector quantity?",
+   "answer": "D) Temperature"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "21",
+   "subject": "ELECTRONICS INFORMATION",
+   "question": "A device on a 120-volt circuit draws 5 amps. How much power does it use?",
+   "answer": "C) 600 watts"
   }
  ]
 }
