@@ -15,6 +15,10 @@
   {
    "date": "2026-12-11",
    "text": "Nobody sees the 30 minutes. Everybody sees the score."
+  },
+  {
+   "date": "2026-12-12",
+   "text": "The test doesn't care how you feel. Show up anyway."
   }
  ],
  "questions": [
@@ -185,6 +189,48 @@
    "subject": "ELECTRONICS INFORMATION",
    "question": "A device on a 120-volt circuit draws 5 amps. How much power does it use?",
    "answer": "C) 600 watts"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A truck's gas tank holds 15 gallons and gets 28 miles per gallon. It starts full and drives 252 miles. What fraction of the tank is left?",
+   "answer": "B) 2/5"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "METICULOUS most nearly means:\n\n\"The armorer was meticulous when cleaning every rifle.\"",
+   "answer": "B) Extremely careful with details"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "What is the slope of the line that passes through the points (−2, 5) and (4, −7)?",
+   "answer": "C) −2"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Pilots run through a written checklist before every flight, even after thousands of hours in the cockpit. Experience makes routine steps feel automatic, and automatic steps are the easiest ones to skip without noticing.\"\n\nWhy do experienced pilots still use checklists?",
+   "answer": "B) Familiar steps are easy to skip"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "In a plant cell, which organelle is the site of photosynthesis?",
+   "answer": "C) Chloroplast"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "21",
+   "subject": "AUTO & SHOP INFORMATION",
+   "question": "Which saw is designed for cutting tight curves in thin wood?",
+   "answer": "B) Coping saw"
   }
  ]
 }
