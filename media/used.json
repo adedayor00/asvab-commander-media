@@ -19,6 +19,10 @@
   {
    "date": "2026-12-12",
    "text": "The test doesn't care how you feel. Show up anyway."
+  },
+  {
+   "date": "2026-12-13",
+   "text": "Rest is earned. Get your 30 minutes in first."
   }
  ],
  "questions": [
@@ -231,6 +235,48 @@
    "subject": "AUTO & SHOP INFORMATION",
    "question": "Which saw is designed for cutting tight curves in thin wood?",
    "answer": "B) Coping saw"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A soldier saves $180 a month. After 7 months he spends 1/3 of his savings on gear, then saves for 5 more months. How much does he have now?",
+   "answer": "B) $1,740"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "VIGILANT most nearly means:\n\n\"The vigilant guard noticed the gate was unlocked.\"",
+   "answer": "A) Watchful and alert"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "If 2x + 3y = 12 and x − y = 1, what is the value of xy?",
+   "answer": "B) 6"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Before a parachute jump, every jumper's gear is inspected by a jumpmaster, not just by the jumper. People tend to see what they expect in their own equipment, so a second set of eyes catches mistakes the owner overlooks.\"\n\nWhy does a jumpmaster inspect the gear?",
+   "answer": "B) A second person catches missed errors"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "What is the chemical symbol for POTASSIUM?",
+   "answer": "C) K"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "21",
+   "subject": "MECHANICAL COMPREHENSION",
+   "question": "A 12-foot lever has its fulcrum 3 feet from a 240-lb load. How much force at the other end of the lever is needed to lift the load?",
+   "answer": "B) 80 lb"
   }
  ]
 }
