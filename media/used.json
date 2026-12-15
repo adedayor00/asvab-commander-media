@@ -23,6 +23,10 @@
   {
    "date": "2026-12-13",
    "text": "Rest is earned. Get your 30 minutes in first."
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Study tired. Study busy. Just don't say \"someday.\""
   }
  ],
  "questions": [
@@ -277,6 +281,48 @@
    "subject": "MECHANICAL COMPREHENSION",
    "question": "A 12-foot lever has its fulcrum 3 feet from a 240-lb load. How much force at the other end of the lever is needed to lift the load?",
    "answer": "B) 80 lb"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "Pipe A fills a tank in 6 hours. Pipe B fills it in 4 hours. Both run for 2 hours, then Pipe A is shut off. How much longer until the tank is full?",
+   "answer": "C) 40 minutes"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "ABATE most nearly means:\n\n\"The platoon waited in the shelter for the storm to abate.\"",
+   "answer": "C) Grow weaker"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "If 3²ˣ⁻¹ = 27, what is the value of x² + 1?",
+   "answer": "A) 5"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Soldiers are taught to trust a compass over instinct. In thick woods, people tend to drift in a curve while believing they are walking straight, so anyone going by feel alone can end up far off course.\"\n\nWhy trust the compass over instinct?",
+   "answer": "D) People drift without noticing"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "Which blood vessel carries oxygen-POOR blood from the heart to the lungs?",
+   "answer": "D) Pulmonary artery"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "21",
+   "subject": "ELECTRONICS INFORMATION",
+   "question": "A 4-ohm, a 6-ohm and a 10-ohm resistor are connected in SERIES to a 40-volt battery. What is the voltage across the 6-ohm resistor?",
+   "answer": "B) 12 volts"
   }
  ]
 }
