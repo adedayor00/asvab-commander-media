@@ -27,6 +27,10 @@
   {
    "date": "2026-12-15",
    "text": "Study tired. Study busy. Just don't say \"someday.\""
+  },
+  {
+   "date": "2026-12-16",
+   "text": "You can't cram discipline. Build it one day at a time."
   }
  ],
  "questions": [
@@ -323,6 +327,48 @@
    "subject": "ELECTRONICS INFORMATION",
    "question": "A 4-ohm, a 6-ohm and a 10-ohm resistor are connected in SERIES to a 40-volt battery. What is the voltage across the 6-ohm resistor?",
    "answer": "B) 12 volts"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A supply truck drives 60 miles to a base at 30 mph, then returns the same 60 miles at 60 mph. What is its average speed for the whole trip?",
+   "answer": "B) 40 mph"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "PLACATE most nearly means:\n\n\"The clerk tried to placate the angry customer.\"",
+   "answer": "D) Soothe"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "The length of a rectangle is 3 more than twice its width. The perimeter is 54. What is the AREA?",
+   "answer": "C) 152"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"In a supply room, new cases of rations go to the back of the shelf and the oldest cases move to the front. Without this habit, older food can sit unnoticed until it expires and has to be thrown away.\"\n\nWhy do new cases go to the back?",
+   "answer": "A) So older food is used before it expires"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "Which gas makes up MOST of Earth's atmosphere?",
+   "answer": "B) Nitrogen"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "21",
+   "subject": "AUTO & SHOP INFORMATION",
+   "question": "An engine overheats even though the coolant is full. Which part, if STUCK CLOSED, is the most likely cause?",
+   "answer": "D) Thermostat"
   }
  ]
 }
