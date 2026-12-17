@@ -31,6 +31,10 @@
   {
    "date": "2026-12-16",
    "text": "You can't cram discipline. Build it one day at a time."
+  },
+  {
+   "date": "2026-12-17",
+   "text": "The score you want is hiding in the practice you keep skipping."
   }
  ],
  "questions": [
@@ -369,6 +373,48 @@
    "subject": "AUTO & SHOP INFORMATION",
    "question": "An engine overheats even though the coolant is full. Which part, if STUCK CLOSED, is the most likely cause?",
    "answer": "D) Thermostat"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A 20-quart coolant mix is 25% antifreeze. How many quarts of pure antifreeze must be added to make it 40% antifreeze?",
+   "answer": "C) 5 quarts"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "MITIGATE most nearly means:\n\n\"The crew stacked sandbags to mitigate the flood damage.\"",
+   "answer": "A) Make less severe"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "Simplify:\n\n(x + 5)² − (x − 5)²",
+   "answer": "D) 20x"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Soldiers on night guard avoid looking at bright lights. Eyes can need about 30 minutes to adjust fully to the dark, and one flash of white light can undo that in seconds.\"\n\nWhy do the soldiers avoid bright lights?",
+   "answer": "B) To protect their night vision"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "A solution with a pH of 3 is how many times more ACIDIC than a solution with a pH of 5?",
+   "answer": "C) 100 times"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "21",
+   "subject": "MECHANICAL COMPREHENSION",
+   "question": "A block and tackle has 4 rope strands supporting a 600-lb engine. Ignoring friction, how much pull is needed to lift it?",
+   "answer": "A) 150 lb"
   }
  ]
 }
