@@ -35,6 +35,10 @@
   {
    "date": "2026-12-17",
    "text": "The score you want is hiding in the practice you keep skipping."
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Tired is a feeling. Thirty minutes is a decision."
   }
  ],
  "questions": [
@@ -415,6 +419,48 @@
    "subject": "MECHANICAL COMPREHENSION",
    "question": "A block and tackle has 4 rope strands supporting a 600-lb engine. Ignoring friction, how much pull is needed to lift it?",
    "answer": "A) 150 lb"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A unit of 30 soldiers has enough rations for 12 days. After 4 days, 10 more soldiers join. How many more days will the remaining rations last?",
+   "answer": "B) 6 days"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "INNOCUOUS most nearly means:\n\n\"The strange noise outside the tent turned out to be innocuous, just the wind.\"",
+   "answer": "A) Harmless"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "If x/3 + x/4 = 14, what is the value of x?",
+   "answer": "C) 24"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Recruits are told to lay out their uniform and gear the night before an early formation. In the morning, when time is short and people are tired, small items are easy to forget, and one missing item can make a soldier late.\"\n\nWhy are recruits told to prepare their gear the night before?",
+   "answer": "B) A rushed, tired morning makes forgetting likely"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "What kind of energy is stored in a stretched rubber band?",
+   "answer": "C) Elastic potential energy"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "21",
+   "subject": "ELECTRONICS INFORMATION",
+   "question": "A 60-watt bulb operates on a 120-volt circuit. What is the resistance of the bulb?",
+   "answer": "D) 240 ohms"
   }
  ]
 }
