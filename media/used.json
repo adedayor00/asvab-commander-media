@@ -39,6 +39,10 @@
   {
    "date": "2026-12-18",
    "text": "Tired is a feeling. Thirty minutes is a decision."
+  },
+  {
+   "date": "2026-12-19",
+   "text": "Your score is built on the days nobody is watching."
   }
  ],
  "questions": [
@@ -461,6 +465,48 @@
    "subject": "ELECTRONICS INFORMATION",
    "question": "A 60-watt bulb operates on a 120-volt circuit. What is the resistance of the bulb?",
    "answer": "D) 240 ohms"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A soldier puts $2,400 in an account that pays 3.5% simple interest per year. How much INTEREST does she earn in 3 years?",
+   "answer": "C) $252"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "PRUDENT most nearly means:\n\n\"A prudent leader checks the weather before every road march.\"",
+   "answer": "B) Wise and careful"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "A right triangle has legs of 9 and 12. What is its PERIMETER?",
+   "answer": "C) 36"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Before crossing a river, soldiers unbuckle the chest and waist straps on their rucksacks. If a soldier slips into deep water with a heavy pack strapped on tight, the pack can drag them under before they get free.\"\n\nWhy are the straps unbuckled?",
+   "answer": "C) So the pack can be dropped fast in deep water"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "If an object's SPEED doubles, its kinetic energy is multiplied by:",
+   "answer": "B) 4"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "21",
+   "subject": "AUTO & SHOP INFORMATION",
+   "question": "Which tool is used to tighten a bolt to an EXACT, specified tightness?",
+   "answer": "B) Torque wrench"
   }
  ]
 }
