@@ -47,6 +47,10 @@
     {
       "date": "2026-12-20",
       "text": "Excuses don't raise scores. Reps do."
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Monday doesn't need motivation. It needs a plan and 30 minutes."
     }
   ],
   "questions": [
@@ -553,6 +557,48 @@
       "subject": "MECHANICAL COMPREHENSION",
       "question": "A ramp is 12 feet long and rises 3 feet. Ignoring friction, how much force is needed to push a 200-lb crate up the ramp?",
       "answer": "B) 50 lb"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "11",
+      "subject": "ARITHMETIC REASONING",
+      "question": "A soldier rents a car for $45 per day plus $0.20 per mile. He keeps it 3 days and pays $183 total. How many miles did he drive?",
+      "answer": "B) 240 miles"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "13",
+      "subject": "WORD KNOWLEDGE",
+      "question": "FORTITUDE most nearly means:\n\n\"Ruck marching 12 miles in freezing rain takes real fortitude.\"",
+      "answer": "B) Courage and endurance"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "15",
+      "subject": "MATH KNOWLEDGE",
+      "question": "The diagonal of a square is 10 inches. What is the AREA of the square?",
+      "answer": "B) 50 sq in"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "17",
+      "subject": "PARAGRAPH COMPREHENSION",
+      "question": "\"Before a patrol, team leaders give every soldier a specific job, such as navigator, radio operator or rear security. When everyone knows their role ahead of time, the team can react to trouble at once instead of stopping to decide who does what.\"\n\nWhy are jobs assigned before a patrol?",
+      "answer": "B) So the team can react without delay"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "19",
+      "subject": "GENERAL SCIENCE",
+      "question": "Which type of rock forms when magma or lava cools and hardens?",
+      "answer": "C) Igneous"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "21",
+      "subject": "ELECTRONICS INFORMATION",
+      "question": "Which component allows electric current to flow in only ONE direction?",
+      "answer": "C) Diode"
     }
   ]
 }
