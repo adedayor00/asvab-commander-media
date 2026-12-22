@@ -46,7 +46,7 @@ card('_out',[(f'Comment your score out of {n}',80,CR),('Keep practicing at asvab
 L=['_in.mp4']
 for i,(f,nm) in enumerate(parts):
     a,b=cuts(f);print(f,round(a,2),round(b,2),flush=True);frame(i)
-    run(['ffmpeg','-v','error','-y','-loop','1','-framerate','30','-i',f'_bg{i}.png','-ss',f'{a:.2f}','-to',f'{b:.2f}','-i',f,'-filter_complex','[1:v]crop=540:940:90:158,scale=620:1080:flags=lanczos,fps=30[c];[0:v][c]overlay=650:0:shortest=1,format=yuv420p[v];[1:a]loudnorm=I=-16:TP=-1.5,aresample=48000,aformat=channel_layouts=stereo[a]','-map','[v]','-map','[a]','-c:v','libx264','-preset','veryfast','-crf','21','-c:a','aac','-b:a','128k','-ar','48000','-shortest',f'_p{i}.mp4']);L.append(f'_p{i}.mp4')
+    run(['ffmpeg','-v','error','-y','-loop','1','-framerate','30','-i',f'_bg{i}.png','-ss',f'{a:.2f}','-to',f'{b:.2f}','-i',f,'-filter_complex','[1:v]scale=1080:1920,crop=810:1410:135:237,scale=620:1080:flags=lanczos,fps=30[c];[0:v][c]overlay=650:0:shortest=1,format=yuv420p[v];[1:a]loudnorm=I=-16:TP=-1.5,aresample=48000,aformat=channel_layouts=stereo[a]','-map','[v]','-map','[a]','-c:v','libx264','-preset','veryfast','-crf','21','-c:a','aac','-b:a','128k','-ar','48000','-shortest',f'_p{i}.mp4']);L.append(f'_p{i}.mp4')
 L.append('_out.mp4');open('_l.txt','w').writelines(f"file '{x}'\n" for x in L)
 run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','_l.txt','-c','copy','-movflags','+faststart',out])
 print(S.run(['ffprobe','-v','error','-show_entries','format=duration,size','-of','csv=p=0',out],stdout=S.PIPE,text=True).stdout)
