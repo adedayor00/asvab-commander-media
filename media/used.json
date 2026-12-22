@@ -51,6 +51,10 @@
     {
       "date": "2026-12-21",
       "text": "Monday doesn't need motivation. It needs a plan and 30 minutes."
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Discipline is a promise you keep to yourself when no one is checking."
     }
   ],
   "questions": [
@@ -599,6 +603,48 @@
       "subject": "ELECTRONICS INFORMATION",
       "question": "Which component allows electric current to flow in only ONE direction?",
       "answer": "C) Diode"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "11",
+      "subject": "ARITHMETIC REASONING",
+      "question": "A pair of boots costs $120. The price goes UP 20%, then the new price is cut by 20%. What is the final price?",
+      "answer": "D) $115.20"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "13",
+      "subject": "WORD KNOWLEDGE",
+      "question": "OBSTINATE most nearly means:\n\n\"The obstinate private refused to change his story, even after seeing the evidence.\"",
+      "answer": "C) Stubborn"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "15",
+      "subject": "MATH KNOWLEDGE",
+      "question": "A cylinder has a radius of 3 inches and a height of 8 inches. What is its VOLUME?",
+      "answer": "D) 72π cubic inches"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "17",
+      "subject": "PARAGRAPH COMPREHENSION",
+      "question": "\"Radio operators use short, standard phrases like 'say again' and 'over.' Signals are often weak or broken up, but standard phrases can be recognized even when part of a message is lost.\"\n\nWhy do operators use standard phrases?",
+      "answer": "C) Understood on a weak signal"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "19",
+      "subject": "GENERAL SCIENCE",
+      "question": "A rock is dropped from rest. Ignoring air resistance, how FAST is it falling after 3 seconds?\n(g = 9.8 m/s²)",
+      "answer": "A) 29.4 m/s"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "21",
+      "subject": "AUTO & SHOP INFORMATION",
+      "question": "Which tool is used to cut THREADS on the INSIDE of a drilled hole?",
+      "answer": "B) Tap"
     }
   ]
 }
