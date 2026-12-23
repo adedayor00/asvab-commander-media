@@ -1,650 +1,696 @@
 {
-  "quotes": [
-    {
-      "date": "2026-12-01",
-      "text": "Thirty minutes today beats three hours someday."
-    },
-    {
-      "date": "2026-12-04",
-      "text": "Every question you practice tonight is one you won't fear on test day."
-    },
-    {
-      "date": "2026-12-10",
-      "text": "Ranks are earned one rep at a time. So are scores."
-    },
-    {
-      "date": "2026-12-11",
-      "text": "Nobody sees the 30 minutes. Everybody sees the score."
-    },
-    {
-      "date": "2026-12-12",
-      "text": "The test doesn't care how you feel. Show up anyway."
-    },
-    {
-      "date": "2026-12-13",
-      "text": "Rest is earned. Get your 30 minutes in first."
-    },
-    {
-      "date": "2026-12-15",
-      "text": "Study tired. Study busy. Just don't say \"someday.\""
-    },
-    {
-      "date": "2026-12-16",
-      "text": "You can't cram discipline. Build it one day at a time."
-    },
-    {
-      "date": "2026-12-17",
-      "text": "The score you want is hiding in the practice you keep skipping."
-    },
-    {
-      "date": "2026-12-18",
-      "text": "Tired is a feeling. Thirty minutes is a decision."
-    },
-    {
-      "date": "2026-12-19",
-      "text": "Your score is built on the days nobody is watching."
-    },
-    {
-      "date": "2026-12-20",
-      "text": "Excuses don't raise scores. Reps do."
-    },
-    {
-      "date": "2026-12-21",
-      "text": "Monday doesn't need motivation. It needs a plan and 30 minutes."
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Discipline is a promise you keep to yourself when no one is checking."
-    }
-  ],
-  "questions": [
-    {
-      "date": "2026-12-01",
-      "slot": "11",
-      "subject": "ARITHMETIC REASONING",
-      "question": "Train A leaves a station at 2:15 PM going 48 mph. Train B leaves the same station at 3:00 PM going 60 mph in the same direction. At what time does Train B catch Train A?",
-      "answer": "B) 6:00 PM"
-    },
-    {
-      "date": "2026-12-01",
-      "slot": "13",
-      "subject": "WORD KNOWLEDGE",
-      "question": "LACONIC most nearly means:\n\n\"His laconic reply ended the meeting quickly.\"",
-      "answer": "A) Brief and to the point"
-    },
-    {
-      "date": "2026-12-01",
-      "slot": "15",
-      "subject": "MATH KNOWLEDGE",
-      "question": "If 3x − 7 = 2(x + 4), what is the value of x² − 10x?",
-      "answer": "A) 75"
-    },
-    {
-      "date": "2026-12-01",
-      "slot": "17",
-      "subject": "PARAGRAPH COMPREHENSION",
-      "question": "\"Before a long road march, recruits are told to break in new boots for at least two weeks. Stiff, unworn boots are one of the most common causes of blisters, which can keep a recruit out of training for days.\"\n\nWhy should new boots be broken in?",
-      "answer": "B) To prevent blisters that interrupt training"
-    },
-    {
-      "date": "2026-12-01",
-      "slot": "19",
-      "subject": "GENERAL SCIENCE",
-      "question": "Which of the following is a CHEMICAL change?",
-      "answer": "D) Iron rusting"
-    },
-    {
-      "date": "2026-12-01",
-      "slot": "21",
-      "subject": "ELECTRONICS INFORMATION",
-      "question": "Two 6-ohm resistors are connected in PARALLEL across a 12-volt battery. What is the total current?",
-      "answer": "C) 4 amps"
-    },
-    {
-      "date": "2026-12-04",
-      "slot": "11",
-      "subject": "ARITHMETIC REASONING",
-      "question": "A store marks a jacket up 40% over its cost, then puts it on sale for 25% off. The sale price is $63. What did the jacket cost the store?",
-      "answer": "C) $60"
-    },
-    {
-      "date": "2026-12-04",
-      "slot": "13",
-      "subject": "WORD KNOWLEDGE",
-      "question": "AUSTERE most nearly means:\n\n\"The barracks were austere: bare walls, a cot and a footlocker.\"",
-      "answer": "D) Severe and plain"
-    },
-    {
-      "date": "2026-12-04",
-      "slot": "15",
-      "subject": "MATH KNOWLEDGE",
-      "question": "The angles of a triangle are in the ratio 2 : 3 : 4. What is the measure of the LARGEST angle?",
-      "answer": "B) 80°"
-    },
-    {
-      "date": "2026-12-04",
-      "slot": "17",
-      "subject": "PARAGRAPH COMPREHENSION",
-      "question": "\"Sentries are taught to challenge anyone approaching their post at night, even people they recognize. A familiar face in poor light can be mistaken, and a uniform alone proves nothing about who is wearing it.\"\n\nWhy do sentries challenge people they recognize?",
-      "answer": "D) Looks can't confirm identity at night"
-    },
-    {
-      "date": "2026-12-04",
-      "slot": "19",
-      "subject": "GENERAL SCIENCE",
-      "question": "A toolbox has a mass of 10 kg on Earth. What is its MASS on the Moon, where gravity is about 1/6 as strong?",
-      "answer": "A) 10 kg"
-    },
-    {
-      "date": "2026-12-04",
-      "slot": "21",
-      "subject": "AUTO & SHOP INFORMATION",
-      "question": "Which tool is used to measure the GAP on a spark plug?",
-      "answer": "C) Feeler gauge"
-    },
-    {
-      "date": "2026-12-10",
-      "slot": "11",
-      "subject": "ARITHMETIC REASONING",
-      "question": "8 soldiers can fill 240 sandbags in 3 hours. At the same rate, how many hours will it take 12 soldiers to fill 600 sandbags?",
-      "answer": "B) 5 hours"
-    },
-    {
-      "date": "2026-12-10",
-      "slot": "13",
-      "subject": "WORD KNOWLEDGE",
-      "question": "CANDID most nearly means:\n\n\"The sergeant gave a candid assessment of the platoon's performance.\"",
-      "answer": "B) Frank and honest"
-    },
-    {
-      "date": "2026-12-10",
-      "slot": "15",
-      "subject": "MATH KNOWLEDGE",
-      "question": "If x² − 5x − 14 = 0 and x > 0, what is the value of x² + x?",
-      "answer": "B) 56"
-    },
-    {
-      "date": "2026-12-10",
-      "slot": "17",
-      "subject": "PARAGRAPH COMPREHENSION",
-      "question": "\"During field exercises, soldiers drink water on a schedule instead of waiting until they feel thirsty. By the time thirst appears, the body is often already dehydrated, and performance can drop.\"\n\nWhy do soldiers drink on a schedule?",
-      "answer": "B) Thirst shows up after dehydration has begun"
-    },
-    {
-      "date": "2026-12-10",
-      "slot": "19",
-      "subject": "GENERAL SCIENCE",
-      "question": "Sound travels FASTEST through which of these?",
-      "answer": "C) Steel"
-    },
-    {
-      "date": "2026-12-10",
-      "slot": "21",
-      "subject": "MECHANICAL COMPREHENSION",
-      "question": "Gear A has 12 teeth and drives Gear B, which has 36 teeth. If Gear A turns at 90 RPM, how fast does Gear B turn?",
-      "answer": "A) 30 RPM"
-    },
-    {
-      "date": "2026-12-11",
-      "slot": "11",
-      "subject": "ARITHMETIC REASONING",
-      "question": "A recruit's average on 4 practice tests is 82. What score does she need on the 5th test to raise her average to 85?",
-      "answer": "D) 97"
-    },
-    {
-      "date": "2026-12-11",
-      "slot": "13",
-      "subject": "WORD KNOWLEDGE",
-      "question": "TENACIOUS most nearly means:\n\n\"The tenacious recruit kept retaking the run until she passed.\"",
-      "answer": "B) Persistent"
-    },
-    {
-      "date": "2026-12-11",
-      "slot": "15",
-      "subject": "MATH KNOWLEDGE",
-      "question": "The area of a circle is 49π square inches. What is its circumference?",
-      "answer": "B) 14π in"
-    },
-    {
-      "date": "2026-12-11",
-      "slot": "17",
-      "subject": "PARAGRAPH COMPREHENSION",
-      "question": "\"Military convoys keep a set gap between vehicles. If trucks bunch together, one roadside blast can damage several at once, and a sudden stop can set off a chain of collisions.\"\n\nWhy do convoy vehicles keep a gap?",
-      "answer": "B) To limit damage from one attack or a sudden stop"
-    },
-    {
-      "date": "2026-12-11",
-      "slot": "19",
-      "subject": "GENERAL SCIENCE",
-      "question": "Which of the following is NOT a vector quantity?",
-      "answer": "D) Temperature"
-    },
-    {
-      "date": "2026-12-11",
-      "slot": "21",
-      "subject": "ELECTRONICS INFORMATION",
-      "question": "A device on a 120-volt circuit draws 5 amps. How much power does it use?",
-      "answer": "C) 600 watts"
-    },
-    {
-      "date": "2026-12-12",
-      "slot": "11",
-      "subject": "ARITHMETIC REASONING",
-      "question": "A truck's gas tank holds 15 gallons and gets 28 miles per gallon. It starts full and drives 252 miles. What fraction of the tank is left?",
-      "answer": "B) 2/5"
-    },
-    {
-      "date": "2026-12-12",
-      "slot": "13",
-      "subject": "WORD KNOWLEDGE",
-      "question": "METICULOUS most nearly means:\n\n\"The armorer was meticulous when cleaning every rifle.\"",
-      "answer": "B) Extremely careful with details"
-    },
-    {
-      "date": "2026-12-12",
-      "slot": "15",
-      "subject": "MATH KNOWLEDGE",
-      "question": "What is the slope of the line that passes through the points (−2, 5) and (4, −7)?",
-      "answer": "C) −2"
-    },
-    {
-      "date": "2026-12-12",
-      "slot": "17",
-      "subject": "PARAGRAPH COMPREHENSION",
-      "question": "\"Pilots run through a written checklist before every flight, even after thousands of hours in the cockpit. Experience makes routine steps feel automatic, and automatic steps are the easiest ones to skip without noticing.\"\n\nWhy do experienced pilots still use checklists?",
-      "answer": "B) Familiar steps are easy to skip"
-    },
-    {
-      "date": "2026-12-12",
-      "slot": "19",
-      "subject": "GENERAL SCIENCE",
-      "question": "In a plant cell, which organelle is the site of photosynthesis?",
-      "answer": "C) Chloroplast"
-    },
-    {
-      "date": "2026-12-12",
-      "slot": "21",
-      "subject": "AUTO & SHOP INFORMATION",
-      "question": "Which saw is designed for cutting tight curves in thin wood?",
-      "answer": "B) Coping saw"
-    },
-    {
-      "date": "2026-12-13",
-      "slot": "11",
-      "subject": "ARITHMETIC REASONING",
-      "question": "A soldier saves $180 a month. After 7 months he spends 1/3 of his savings on gear, then saves for 5 more months. How much does he have now?",
-      "answer": "B) $1,740"
-    },
-    {
-      "date": "2026-12-13",
-      "slot": "13",
-      "subject": "WORD KNOWLEDGE",
-      "question": "VIGILANT most nearly means:\n\n\"The vigilant guard noticed the gate was unlocked.\"",
-      "answer": "A) Watchful and alert"
-    },
-    {
-      "date": "2026-12-13",
-      "slot": "15",
-      "subject": "MATH KNOWLEDGE",
-      "question": "If 2x + 3y = 12 and x − y = 1, what is the value of xy?",
-      "answer": "B) 6"
-    },
-    {
-      "date": "2026-12-13",
-      "slot": "17",
-      "subject": "PARAGRAPH COMPREHENSION",
-      "question": "\"Before a parachute jump, every jumper's gear is inspected by a jumpmaster, not just by the jumper. People tend to see what they expect in their own equipment, so a second set of eyes catches mistakes the owner overlooks.\"\n\nWhy does a jumpmaster inspect the gear?",
-      "answer": "B) A second person catches missed errors"
-    },
-    {
-      "date": "2026-12-13",
-      "slot": "19",
-      "subject": "GENERAL SCIENCE",
-      "question": "What is the chemical symbol for POTASSIUM?",
-      "answer": "C) K"
-    },
-    {
-      "date": "2026-12-13",
-      "slot": "21",
-      "subject": "MECHANICAL COMPREHENSION",
-      "question": "A 12-foot lever has its fulcrum 3 feet from a 240-lb load. How much force at the other end of the lever is needed to lift the load?",
-      "answer": "B) 80 lb"
-    },
-    {
-      "date": "2026-12-15",
-      "slot": "11",
-      "subject": "ARITHMETIC REASONING",
-      "question": "Pipe A fills a tank in 6 hours. Pipe B fills it in 4 hours. Both run for 2 hours, then Pipe A is shut off. How much longer until the tank is full?",
-      "answer": "C) 40 minutes"
-    },
-    {
-      "date": "2026-12-15",
-      "slot": "13",
-      "subject": "WORD KNOWLEDGE",
-      "question": "ABATE most nearly means:\n\n\"The platoon waited in the shelter for the storm to abate.\"",
-      "answer": "C) Grow weaker"
-    },
-    {
-      "date": "2026-12-15",
-      "slot": "15",
-      "subject": "MATH KNOWLEDGE",
-      "question": "If 3²ˣ⁻¹ = 27, what is the value of x² + 1?",
-      "answer": "A) 5"
-    },
-    {
-      "date": "2026-12-15",
-      "slot": "17",
-      "subject": "PARAGRAPH COMPREHENSION",
-      "question": "\"Soldiers are taught to trust a compass over instinct. In thick woods, people tend to drift in a curve while believing they are walking straight, so anyone going by feel alone can end up far off course.\"\n\nWhy trust the compass over instinct?",
-      "answer": "D) People drift without noticing"
-    },
-    {
-      "date": "2026-12-15",
-      "slot": "19",
-      "subject": "GENERAL SCIENCE",
-      "question": "Which blood vessel carries oxygen-POOR blood from the heart to the lungs?",
-      "answer": "D) Pulmonary artery"
-    },
-    {
-      "date": "2026-12-15",
-      "slot": "21",
-      "subject": "ELECTRONICS INFORMATION",
-      "question": "A 4-ohm, a 6-ohm and a 10-ohm resistor are connected in SERIES to a 40-volt battery. What is the voltage across the 6-ohm resistor?",
-      "answer": "B) 12 volts"
-    },
-    {
-      "date": "2026-12-16",
-      "slot": "11",
-      "subject": "ARITHMETIC REASONING",
-      "question": "A supply truck drives 60 miles to a base at 30 mph, then returns the same 60 miles at 60 mph. What is its average speed for the whole trip?",
-      "answer": "B) 40 mph"
-    },
-    {
-      "date": "2026-12-16",
-      "slot": "13",
-      "subject": "WORD KNOWLEDGE",
-      "question": "PLACATE most nearly means:\n\n\"The clerk tried to placate the angry customer.\"",
-      "answer": "D) Soothe"
-    },
-    {
-      "date": "2026-12-16",
-      "slot": "15",
-      "subject": "MATH KNOWLEDGE",
-      "question": "The length of a rectangle is 3 more than twice its width. The perimeter is 54. What is the AREA?",
-      "answer": "C) 152"
-    },
-    {
-      "date": "2026-12-16",
-      "slot": "17",
-      "subject": "PARAGRAPH COMPREHENSION",
-      "question": "\"In a supply room, new cases of rations go to the back of the shelf and the oldest cases move to the front. Without this habit, older food can sit unnoticed until it expires and has to be thrown away.\"\n\nWhy do new cases go to the back?",
-      "answer": "A) So older food is used before it expires"
-    },
-    {
-      "date": "2026-12-16",
-      "slot": "19",
-      "subject": "GENERAL SCIENCE",
-      "question": "Which gas makes up MOST of Earth's atmosphere?",
-      "answer": "B) Nitrogen"
-    },
-    {
-      "date": "2026-12-16",
-      "slot": "21",
-      "subject": "AUTO & SHOP INFORMATION",
-      "question": "An engine overheats even though the coolant is full. Which part, if STUCK CLOSED, is the most likely cause?",
-      "answer": "D) Thermostat"
-    },
-    {
-      "date": "2026-12-17",
-      "slot": "11",
-      "subject": "ARITHMETIC REASONING",
-      "question": "A 20-quart coolant mix is 25% antifreeze. How many quarts of pure antifreeze must be added to make it 40% antifreeze?",
-      "answer": "C) 5 quarts"
-    },
-    {
-      "date": "2026-12-17",
-      "slot": "13",
-      "subject": "WORD KNOWLEDGE",
-      "question": "MITIGATE most nearly means:\n\n\"The crew stacked sandbags to mitigate the flood damage.\"",
-      "answer": "A) Make less severe"
-    },
-    {
-      "date": "2026-12-17",
-      "slot": "15",
-      "subject": "MATH KNOWLEDGE",
-      "question": "Simplify:\n\n(x + 5)² − (x − 5)²",
-      "answer": "D) 20x"
-    },
-    {
-      "date": "2026-12-17",
-      "slot": "17",
-      "subject": "PARAGRAPH COMPREHENSION",
-      "question": "\"Soldiers on night guard avoid looking at bright lights. Eyes can need about 30 minutes to adjust fully to the dark, and one flash of white light can undo that in seconds.\"\n\nWhy do the soldiers avoid bright lights?",
-      "answer": "B) To protect their night vision"
-    },
-    {
-      "date": "2026-12-17",
-      "slot": "19",
-      "subject": "GENERAL SCIENCE",
-      "question": "A solution with a pH of 3 is how many times more ACIDIC than a solution with a pH of 5?",
-      "answer": "C) 100 times"
-    },
-    {
-      "date": "2026-12-17",
-      "slot": "21",
-      "subject": "MECHANICAL COMPREHENSION",
-      "question": "A block and tackle has 4 rope strands supporting a 600-lb engine. Ignoring friction, how much pull is needed to lift it?",
-      "answer": "A) 150 lb"
-    },
-    {
-      "date": "2026-12-18",
-      "slot": "11",
-      "subject": "ARITHMETIC REASONING",
-      "question": "A unit of 30 soldiers has enough rations for 12 days. After 4 days, 10 more soldiers join. How many more days will the remaining rations last?",
-      "answer": "B) 6 days"
-    },
-    {
-      "date": "2026-12-18",
-      "slot": "13",
-      "subject": "WORD KNOWLEDGE",
-      "question": "INNOCUOUS most nearly means:\n\n\"The strange noise outside the tent turned out to be innocuous, just the wind.\"",
-      "answer": "A) Harmless"
-    },
-    {
-      "date": "2026-12-18",
-      "slot": "15",
-      "subject": "MATH KNOWLEDGE",
-      "question": "If x/3 + x/4 = 14, what is the value of x?",
-      "answer": "C) 24"
-    },
-    {
-      "date": "2026-12-18",
-      "slot": "17",
-      "subject": "PARAGRAPH COMPREHENSION",
-      "question": "\"Recruits are told to lay out their uniform and gear the night before an early formation. In the morning, when time is short and people are tired, small items are easy to forget, and one missing item can make a soldier late.\"\n\nWhy are recruits told to prepare their gear the night before?",
-      "answer": "B) A rushed, tired morning makes forgetting likely"
-    },
-    {
-      "date": "2026-12-18",
-      "slot": "19",
-      "subject": "GENERAL SCIENCE",
-      "question": "What kind of energy is stored in a stretched rubber band?",
-      "answer": "C) Elastic potential energy"
-    },
-    {
-      "date": "2026-12-18",
-      "slot": "21",
-      "subject": "ELECTRONICS INFORMATION",
-      "question": "A 60-watt bulb operates on a 120-volt circuit. What is the resistance of the bulb?",
-      "answer": "D) 240 ohms"
-    },
-    {
-      "date": "2026-12-19",
-      "slot": "11",
-      "subject": "ARITHMETIC REASONING",
-      "question": "A soldier puts $2,400 in an account that pays 3.5% simple interest per year. How much INTEREST does she earn in 3 years?",
-      "answer": "C) $252"
-    },
-    {
-      "date": "2026-12-19",
-      "slot": "13",
-      "subject": "WORD KNOWLEDGE",
-      "question": "PRUDENT most nearly means:\n\n\"A prudent leader checks the weather before every road march.\"",
-      "answer": "B) Wise and careful"
-    },
-    {
-      "date": "2026-12-19",
-      "slot": "15",
-      "subject": "MATH KNOWLEDGE",
-      "question": "A right triangle has legs of 9 and 12. What is its PERIMETER?",
-      "answer": "C) 36"
-    },
-    {
-      "date": "2026-12-19",
-      "slot": "17",
-      "subject": "PARAGRAPH COMPREHENSION",
-      "question": "\"Before crossing a river, soldiers unbuckle the chest and waist straps on their rucksacks. If a soldier slips into deep water with a heavy pack strapped on tight, the pack can drag them under before they get free.\"\n\nWhy are the straps unbuckled?",
-      "answer": "C) So the pack can be dropped fast in deep water"
-    },
-    {
-      "date": "2026-12-19",
-      "slot": "19",
-      "subject": "GENERAL SCIENCE",
-      "question": "If an object's SPEED doubles, its kinetic energy is multiplied by:",
-      "answer": "B) 4"
-    },
-    {
-      "date": "2026-12-19",
-      "slot": "21",
-      "subject": "AUTO & SHOP INFORMATION",
-      "question": "Which tool is used to tighten a bolt to an EXACT, specified tightness?",
-      "answer": "B) Torque wrench"
-    },
-    {
-      "date": "2026-12-20",
-      "slot": "11",
-      "subject": "ARITHMETIC REASONING",
-      "question": "A recruiting office orders 120 shirts. 35% are medium. 1/3 of the REST are large, and the remaining shirts are small. How many shirts are small?",
-      "answer": "C) 52"
-    },
-    {
-      "date": "2026-12-20",
-      "slot": "13",
-      "subject": "WORD KNOWLEDGE",
-      "question": "ERRONEOUS most nearly means:\n\n\"The erroneous map coordinates sent the convoy down the wrong road.\"",
-      "answer": "B) Incorrect"
-    },
-    {
-      "date": "2026-12-20",
-      "slot": "15",
-      "subject": "MATH KNOWLEDGE",
-      "question": "What is the value of 2a² − 3b when a = −3 and b = −4?",
-      "answer": "C) 30"
-    },
-    {
-      "date": "2026-12-20",
-      "slot": "17",
-      "subject": "PARAGRAPH COMPREHENSION",
-      "question": "\"Soldiers clean their rifles after every range day, even if they fired only a few rounds. Carbon and moisture left inside can cause rust and jams, and a weapon that fails in the field puts the whole team at risk.\"\n\nWhy clean a rifle after firing only a few rounds?",
-      "answer": "B) Even a little residue can cause failures"
-    },
-    {
-      "date": "2026-12-20",
-      "slot": "19",
-      "subject": "GENERAL SCIENCE",
-      "question": "Which part of an atom has NO electric charge?",
-      "answer": "C) Neutron"
-    },
-    {
-      "date": "2026-12-20",
-      "slot": "21",
-      "subject": "MECHANICAL COMPREHENSION",
-      "question": "A ramp is 12 feet long and rises 3 feet. Ignoring friction, how much force is needed to push a 200-lb crate up the ramp?",
-      "answer": "B) 50 lb"
-    },
-    {
-      "date": "2026-12-21",
-      "slot": "11",
-      "subject": "ARITHMETIC REASONING",
-      "question": "A soldier rents a car for $45 per day plus $0.20 per mile. He keeps it 3 days and pays $183 total. How many miles did he drive?",
-      "answer": "B) 240 miles"
-    },
-    {
-      "date": "2026-12-21",
-      "slot": "13",
-      "subject": "WORD KNOWLEDGE",
-      "question": "FORTITUDE most nearly means:\n\n\"Ruck marching 12 miles in freezing rain takes real fortitude.\"",
-      "answer": "B) Courage and endurance"
-    },
-    {
-      "date": "2026-12-21",
-      "slot": "15",
-      "subject": "MATH KNOWLEDGE",
-      "question": "The diagonal of a square is 10 inches. What is the AREA of the square?",
-      "answer": "B) 50 sq in"
-    },
-    {
-      "date": "2026-12-21",
-      "slot": "17",
-      "subject": "PARAGRAPH COMPREHENSION",
-      "question": "\"Before a patrol, team leaders give every soldier a specific job, such as navigator, radio operator or rear security. When everyone knows their role ahead of time, the team can react to trouble at once instead of stopping to decide who does what.\"\n\nWhy are jobs assigned before a patrol?",
-      "answer": "B) So the team can react without delay"
-    },
-    {
-      "date": "2026-12-21",
-      "slot": "19",
-      "subject": "GENERAL SCIENCE",
-      "question": "Which type of rock forms when magma or lava cools and hardens?",
-      "answer": "C) Igneous"
-    },
-    {
-      "date": "2026-12-21",
-      "slot": "21",
-      "subject": "ELECTRONICS INFORMATION",
-      "question": "Which component allows electric current to flow in only ONE direction?",
-      "answer": "C) Diode"
-    },
-    {
-      "date": "2026-12-22",
-      "slot": "11",
-      "subject": "ARITHMETIC REASONING",
-      "question": "A pair of boots costs $120. The price goes UP 20%, then the new price is cut by 20%. What is the final price?",
-      "answer": "D) $115.20"
-    },
-    {
-      "date": "2026-12-22",
-      "slot": "13",
-      "subject": "WORD KNOWLEDGE",
-      "question": "OBSTINATE most nearly means:\n\n\"The obstinate private refused to change his story, even after seeing the evidence.\"",
-      "answer": "C) Stubborn"
-    },
-    {
-      "date": "2026-12-22",
-      "slot": "15",
-      "subject": "MATH KNOWLEDGE",
-      "question": "A cylinder has a radius of 3 inches and a height of 8 inches. What is its VOLUME?",
-      "answer": "D) 72π cubic inches"
-    },
-    {
-      "date": "2026-12-22",
-      "slot": "17",
-      "subject": "PARAGRAPH COMPREHENSION",
-      "question": "\"Radio operators use short, standard phrases like 'say again' and 'over.' Signals are often weak or broken up, but standard phrases can be recognized even when part of a message is lost.\"\n\nWhy do operators use standard phrases?",
-      "answer": "C) Understood on a weak signal"
-    },
-    {
-      "date": "2026-12-22",
-      "slot": "19",
-      "subject": "GENERAL SCIENCE",
-      "question": "A rock is dropped from rest. Ignoring air resistance, how FAST is it falling after 3 seconds?\n(g = 9.8 m/s²)",
-      "answer": "A) 29.4 m/s"
-    },
-    {
-      "date": "2026-12-22",
-      "slot": "21",
-      "subject": "AUTO & SHOP INFORMATION",
-      "question": "Which tool is used to cut THREADS on the INSIDE of a drilled hole?",
-      "answer": "B) Tap"
-    }
-  ]
+ "quotes": [
+  {
+   "date": "2026-12-01",
+   "text": "Thirty minutes today beats three hours someday."
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Every question you practice tonight is one you won't fear on test day."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Ranks are earned one rep at a time. So are scores."
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Nobody sees the 30 minutes. Everybody sees the score."
+  },
+  {
+   "date": "2026-12-12",
+   "text": "The test doesn't care how you feel. Show up anyway."
+  },
+  {
+   "date": "2026-12-13",
+   "text": "Rest is earned. Get your 30 minutes in first."
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Study tired. Study busy. Just don't say \"someday.\""
+  },
+  {
+   "date": "2026-12-16",
+   "text": "You can't cram discipline. Build it one day at a time."
+  },
+  {
+   "date": "2026-12-17",
+   "text": "The score you want is hiding in the practice you keep skipping."
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Tired is a feeling. Thirty minutes is a decision."
+  },
+  {
+   "date": "2026-12-19",
+   "text": "Your score is built on the days nobody is watching."
+  },
+  {
+   "date": "2026-12-20",
+   "text": "Excuses don't raise scores. Reps do."
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Monday doesn't need motivation. It needs a plan and 30 minutes."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Discipline is a promise you keep to yourself when no one is checking."
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Ready isn't a feeling. It's what 30 minutes a day builds."
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-01",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "Train A leaves a station at 2:15 PM going 48 mph. Train B leaves the same station at 3:00 PM going 60 mph in the same direction. At what time does Train B catch Train A?",
+   "answer": "B) 6:00 PM"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "LACONIC most nearly means:\n\n\"His laconic reply ended the meeting quickly.\"",
+   "answer": "A) Brief and to the point"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "If 3x − 7 = 2(x + 4), what is the value of x² − 10x?",
+   "answer": "A) 75"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Before a long road march, recruits are told to break in new boots for at least two weeks. Stiff, unworn boots are one of the most common causes of blisters, which can keep a recruit out of training for days.\"\n\nWhy should new boots be broken in?",
+   "answer": "B) To prevent blisters that interrupt training"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "Which of the following is a CHEMICAL change?",
+   "answer": "D) Iron rusting"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "21",
+   "subject": "ELECTRONICS INFORMATION",
+   "question": "Two 6-ohm resistors are connected in PARALLEL across a 12-volt battery. What is the total current?",
+   "answer": "C) 4 amps"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A store marks a jacket up 40% over its cost, then puts it on sale for 25% off. The sale price is $63. What did the jacket cost the store?",
+   "answer": "C) $60"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "AUSTERE most nearly means:\n\n\"The barracks were austere: bare walls, a cot and a footlocker.\"",
+   "answer": "D) Severe and plain"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "The angles of a triangle are in the ratio 2 : 3 : 4. What is the measure of the LARGEST angle?",
+   "answer": "B) 80°"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Sentries are taught to challenge anyone approaching their post at night, even people they recognize. A familiar face in poor light can be mistaken, and a uniform alone proves nothing about who is wearing it.\"\n\nWhy do sentries challenge people they recognize?",
+   "answer": "D) Looks can't confirm identity at night"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "A toolbox has a mass of 10 kg on Earth. What is its MASS on the Moon, where gravity is about 1/6 as strong?",
+   "answer": "A) 10 kg"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "21",
+   "subject": "AUTO & SHOP INFORMATION",
+   "question": "Which tool is used to measure the GAP on a spark plug?",
+   "answer": "C) Feeler gauge"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "8 soldiers can fill 240 sandbags in 3 hours. At the same rate, how many hours will it take 12 soldiers to fill 600 sandbags?",
+   "answer": "B) 5 hours"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "CANDID most nearly means:\n\n\"The sergeant gave a candid assessment of the platoon's performance.\"",
+   "answer": "B) Frank and honest"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "If x² − 5x − 14 = 0 and x > 0, what is the value of x² + x?",
+   "answer": "B) 56"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"During field exercises, soldiers drink water on a schedule instead of waiting until they feel thirsty. By the time thirst appears, the body is often already dehydrated, and performance can drop.\"\n\nWhy do soldiers drink on a schedule?",
+   "answer": "B) Thirst shows up after dehydration has begun"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "Sound travels FASTEST through which of these?",
+   "answer": "C) Steel"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "21",
+   "subject": "MECHANICAL COMPREHENSION",
+   "question": "Gear A has 12 teeth and drives Gear B, which has 36 teeth. If Gear A turns at 90 RPM, how fast does Gear B turn?",
+   "answer": "A) 30 RPM"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A recruit's average on 4 practice tests is 82. What score does she need on the 5th test to raise her average to 85?",
+   "answer": "D) 97"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "TENACIOUS most nearly means:\n\n\"The tenacious recruit kept retaking the run until she passed.\"",
+   "answer": "B) Persistent"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "The area of a circle is 49π square inches. What is its circumference?",
+   "answer": "B) 14π in"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Military convoys keep a set gap between vehicles. If trucks bunch together, one roadside blast can damage several at once, and a sudden stop can set off a chain of collisions.\"\n\nWhy do convoy vehicles keep a gap?",
+   "answer": "B) To limit damage from one attack or a sudden stop"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "Which of the following is NOT a vector quantity?",
+   "answer": "D) Temperature"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "21",
+   "subject": "ELECTRONICS INFORMATION",
+   "question": "A device on a 120-volt circuit draws 5 amps. How much power does it use?",
+   "answer": "C) 600 watts"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A truck's gas tank holds 15 gallons and gets 28 miles per gallon. It starts full and drives 252 miles. What fraction of the tank is left?",
+   "answer": "B) 2/5"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "METICULOUS most nearly means:\n\n\"The armorer was meticulous when cleaning every rifle.\"",
+   "answer": "B) Extremely careful with details"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "What is the slope of the line that passes through the points (−2, 5) and (4, −7)?",
+   "answer": "C) −2"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Pilots run through a written checklist before every flight, even after thousands of hours in the cockpit. Experience makes routine steps feel automatic, and automatic steps are the easiest ones to skip without noticing.\"\n\nWhy do experienced pilots still use checklists?",
+   "answer": "B) Familiar steps are easy to skip"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "In a plant cell, which organelle is the site of photosynthesis?",
+   "answer": "C) Chloroplast"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "21",
+   "subject": "AUTO & SHOP INFORMATION",
+   "question": "Which saw is designed for cutting tight curves in thin wood?",
+   "answer": "B) Coping saw"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A soldier saves $180 a month. After 7 months he spends 1/3 of his savings on gear, then saves for 5 more months. How much does he have now?",
+   "answer": "B) $1,740"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "VIGILANT most nearly means:\n\n\"The vigilant guard noticed the gate was unlocked.\"",
+   "answer": "A) Watchful and alert"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "If 2x + 3y = 12 and x − y = 1, what is the value of xy?",
+   "answer": "B) 6"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Before a parachute jump, every jumper's gear is inspected by a jumpmaster, not just by the jumper. People tend to see what they expect in their own equipment, so a second set of eyes catches mistakes the owner overlooks.\"\n\nWhy does a jumpmaster inspect the gear?",
+   "answer": "B) A second person catches missed errors"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "What is the chemical symbol for POTASSIUM?",
+   "answer": "C) K"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "21",
+   "subject": "MECHANICAL COMPREHENSION",
+   "question": "A 12-foot lever has its fulcrum 3 feet from a 240-lb load. How much force at the other end of the lever is needed to lift the load?",
+   "answer": "B) 80 lb"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "Pipe A fills a tank in 6 hours. Pipe B fills it in 4 hours. Both run for 2 hours, then Pipe A is shut off. How much longer until the tank is full?",
+   "answer": "C) 40 minutes"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "ABATE most nearly means:\n\n\"The platoon waited in the shelter for the storm to abate.\"",
+   "answer": "C) Grow weaker"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "If 3²ˣ⁻¹ = 27, what is the value of x² + 1?",
+   "answer": "A) 5"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Soldiers are taught to trust a compass over instinct. In thick woods, people tend to drift in a curve while believing they are walking straight, so anyone going by feel alone can end up far off course.\"\n\nWhy trust the compass over instinct?",
+   "answer": "D) People drift without noticing"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "Which blood vessel carries oxygen-POOR blood from the heart to the lungs?",
+   "answer": "D) Pulmonary artery"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "21",
+   "subject": "ELECTRONICS INFORMATION",
+   "question": "A 4-ohm, a 6-ohm and a 10-ohm resistor are connected in SERIES to a 40-volt battery. What is the voltage across the 6-ohm resistor?",
+   "answer": "B) 12 volts"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A supply truck drives 60 miles to a base at 30 mph, then returns the same 60 miles at 60 mph. What is its average speed for the whole trip?",
+   "answer": "B) 40 mph"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "PLACATE most nearly means:\n\n\"The clerk tried to placate the angry customer.\"",
+   "answer": "D) Soothe"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "The length of a rectangle is 3 more than twice its width. The perimeter is 54. What is the AREA?",
+   "answer": "C) 152"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"In a supply room, new cases of rations go to the back of the shelf and the oldest cases move to the front. Without this habit, older food can sit unnoticed until it expires and has to be thrown away.\"\n\nWhy do new cases go to the back?",
+   "answer": "A) So older food is used before it expires"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "Which gas makes up MOST of Earth's atmosphere?",
+   "answer": "B) Nitrogen"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "21",
+   "subject": "AUTO & SHOP INFORMATION",
+   "question": "An engine overheats even though the coolant is full. Which part, if STUCK CLOSED, is the most likely cause?",
+   "answer": "D) Thermostat"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A 20-quart coolant mix is 25% antifreeze. How many quarts of pure antifreeze must be added to make it 40% antifreeze?",
+   "answer": "C) 5 quarts"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "MITIGATE most nearly means:\n\n\"The crew stacked sandbags to mitigate the flood damage.\"",
+   "answer": "A) Make less severe"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "Simplify:\n\n(x + 5)² − (x − 5)²",
+   "answer": "D) 20x"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Soldiers on night guard avoid looking at bright lights. Eyes can need about 30 minutes to adjust fully to the dark, and one flash of white light can undo that in seconds.\"\n\nWhy do the soldiers avoid bright lights?",
+   "answer": "B) To protect their night vision"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "A solution with a pH of 3 is how many times more ACIDIC than a solution with a pH of 5?",
+   "answer": "C) 100 times"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "21",
+   "subject": "MECHANICAL COMPREHENSION",
+   "question": "A block and tackle has 4 rope strands supporting a 600-lb engine. Ignoring friction, how much pull is needed to lift it?",
+   "answer": "A) 150 lb"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A unit of 30 soldiers has enough rations for 12 days. After 4 days, 10 more soldiers join. How many more days will the remaining rations last?",
+   "answer": "B) 6 days"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "INNOCUOUS most nearly means:\n\n\"The strange noise outside the tent turned out to be innocuous, just the wind.\"",
+   "answer": "A) Harmless"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "If x/3 + x/4 = 14, what is the value of x?",
+   "answer": "C) 24"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Recruits are told to lay out their uniform and gear the night before an early formation. In the morning, when time is short and people are tired, small items are easy to forget, and one missing item can make a soldier late.\"\n\nWhy are recruits told to prepare their gear the night before?",
+   "answer": "B) A rushed, tired morning makes forgetting likely"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "What kind of energy is stored in a stretched rubber band?",
+   "answer": "C) Elastic potential energy"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "21",
+   "subject": "ELECTRONICS INFORMATION",
+   "question": "A 60-watt bulb operates on a 120-volt circuit. What is the resistance of the bulb?",
+   "answer": "D) 240 ohms"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A soldier puts $2,400 in an account that pays 3.5% simple interest per year. How much INTEREST does she earn in 3 years?",
+   "answer": "C) $252"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "PRUDENT most nearly means:\n\n\"A prudent leader checks the weather before every road march.\"",
+   "answer": "B) Wise and careful"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "A right triangle has legs of 9 and 12. What is its PERIMETER?",
+   "answer": "C) 36"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Before crossing a river, soldiers unbuckle the chest and waist straps on their rucksacks. If a soldier slips into deep water with a heavy pack strapped on tight, the pack can drag them under before they get free.\"\n\nWhy are the straps unbuckled?",
+   "answer": "C) So the pack can be dropped fast in deep water"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "If an object's SPEED doubles, its kinetic energy is multiplied by:",
+   "answer": "B) 4"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "21",
+   "subject": "AUTO & SHOP INFORMATION",
+   "question": "Which tool is used to tighten a bolt to an EXACT, specified tightness?",
+   "answer": "B) Torque wrench"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A recruiting office orders 120 shirts. 35% are medium. 1/3 of the REST are large, and the remaining shirts are small. How many shirts are small?",
+   "answer": "C) 52"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "ERRONEOUS most nearly means:\n\n\"The erroneous map coordinates sent the convoy down the wrong road.\"",
+   "answer": "B) Incorrect"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "What is the value of 2a² − 3b when a = −3 and b = −4?",
+   "answer": "C) 30"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Soldiers clean their rifles after every range day, even if they fired only a few rounds. Carbon and moisture left inside can cause rust and jams, and a weapon that fails in the field puts the whole team at risk.\"\n\nWhy clean a rifle after firing only a few rounds?",
+   "answer": "B) Even a little residue can cause failures"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "Which part of an atom has NO electric charge?",
+   "answer": "C) Neutron"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "21",
+   "subject": "MECHANICAL COMPREHENSION",
+   "question": "A ramp is 12 feet long and rises 3 feet. Ignoring friction, how much force is needed to push a 200-lb crate up the ramp?",
+   "answer": "B) 50 lb"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A soldier rents a car for $45 per day plus $0.20 per mile. He keeps it 3 days and pays $183 total. How many miles did he drive?",
+   "answer": "B) 240 miles"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "FORTITUDE most nearly means:\n\n\"Ruck marching 12 miles in freezing rain takes real fortitude.\"",
+   "answer": "B) Courage and endurance"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "The diagonal of a square is 10 inches. What is the AREA of the square?",
+   "answer": "B) 50 sq in"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Before a patrol, team leaders give every soldier a specific job, such as navigator, radio operator or rear security. When everyone knows their role ahead of time, the team can react to trouble at once instead of stopping to decide who does what.\"\n\nWhy are jobs assigned before a patrol?",
+   "answer": "B) So the team can react without delay"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "Which type of rock forms when magma or lava cools and hardens?",
+   "answer": "C) Igneous"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "21",
+   "subject": "ELECTRONICS INFORMATION",
+   "question": "Which component allows electric current to flow in only ONE direction?",
+   "answer": "C) Diode"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A pair of boots costs $120. The price goes UP 20%, then the new price is cut by 20%. What is the final price?",
+   "answer": "D) $115.20"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "OBSTINATE most nearly means:\n\n\"The obstinate private refused to change his story, even after seeing the evidence.\"",
+   "answer": "C) Stubborn"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "A cylinder has a radius of 3 inches and a height of 8 inches. What is its VOLUME?",
+   "answer": "D) 72π cubic inches"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Radio operators use short, standard phrases like 'say again' and 'over.' Signals are often weak or broken up, but standard phrases can be recognized even when part of a message is lost.\"\n\nWhy do operators use standard phrases?",
+   "answer": "C) Understood on a weak signal"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "A rock is dropped from rest. Ignoring air resistance, how FAST is it falling after 3 seconds?\n(g = 9.8 m/s²)",
+   "answer": "A) 29.4 m/s"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "21",
+   "subject": "AUTO & SHOP INFORMATION",
+   "question": "Which tool is used to cut THREADS on the INSIDE of a drilled hole?",
+   "answer": "B) Tap"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "Sgt. Diaz is 3 times as old as his son. In 12 years, he will be twice as old as his son. How old is the son NOW?",
+   "answer": "C) 12"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "CURSORY most nearly means:\n\n\"He gave the report only a cursory glance before signing it.\"",
+   "answer": "D) Hasty"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "The ratio of x to y is 3 : 5, and x + y = 64. What is y − x?",
+   "answer": "A) 16"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Before a long movement, drivers check tire pressure while the tires are cold. Driving heats the air inside a tire and raises the reading, so a tire checked right after a drive can look properly filled when it is actually low.\"\n\nWhy check tire pressure BEFORE driving?",
+   "answer": "B) Heat can make a low tire read normal"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "What type of chemical bond forms when two atoms SHARE electrons?",
+   "answer": "C) Covalent"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "21",
+   "subject": "MECHANICAL COMPREHENSION",
+   "question": "A wheel and axle has a wheel radius of 12 inches and an axle radius of 2 inches. Ignoring friction, how much force on the wheel lifts a 300-lb load on the axle?",
+   "answer": "D) 50 lb"
+  }
+ ]
 }
