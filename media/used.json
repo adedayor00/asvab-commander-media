@@ -59,6 +59,10 @@
   {
    "date": "2026-12-23",
    "text": "Ready isn't a feeling. It's what 30 minutes a day builds."
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Holidays pause the calendar, not the goal. Thirty minutes still counts."
   }
  ],
  "questions": [
@@ -691,6 +695,48 @@
    "subject": "MECHANICAL COMPREHENSION",
    "question": "A wheel and axle has a wheel radius of 12 inches and an axle radius of 2 inches. Ignoring friction, how much force on the wheel lifts a 300-lb load on the axle?",
    "answer": "D) 50 lb"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A convoy must cover 180 miles in 4 hours. For the first 2 hours it averages 50 mph. What average speed does it need for the rest of the trip?",
+   "answer": "B) 40 mph"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "EPHEMERAL most nearly means:\n\n\"The morning fog was ephemeral; by 0700 the range was clear.\"",
+   "answer": "B) Short-lived"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "If 5(x − 2) − 3(x + 4) = 6, what is the value of x?",
+   "answer": "D) 14"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Before a night movement, soldiers tape down loose gear and fill their canteens all the way. A half-full canteen sloshes, and in the quiet of night, small noises carry far enough to reveal a unit's position.\"\n\nWhy fill canteens all the way?",
+   "answer": "B) To keep noise from giving away position"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "Which organ produces INSULIN, the hormone that helps control blood sugar?",
+   "answer": "B) Pancreas"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "21",
+   "subject": "ELECTRONICS INFORMATION",
+   "question": "A 24-volt circuit has a total resistance of 8 ohms. If the voltage is DOUBLED and the resistance stays the same, what is the new current?",
+   "answer": "C) 6 amps"
   }
  ]
 }

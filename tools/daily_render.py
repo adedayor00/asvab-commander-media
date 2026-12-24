@@ -168,7 +168,7 @@ for k, q in enumerate(C['questions']):
     if which and q['slot'] not in which: continue
     dur = lambda a, pad: len(a)/SR + pad
     vh = tts(q['hook'])
-    qtext = q['question'].replace('\n\n', ' ').replace('"', '')
+    qtext = q.get('say_q') or q['question'].replace('\n\n', ' ').replace('"', '')
     vq = tts(qtext + ' ' + ' '.join(f"{'ABCD'[i]}, {c}." for i, c in enumerate(q['choices'])))
     vs = tts(q['say_steps']); ve = tts(END_SAY + ' Did you get it right? Tell us in the comments.')
     segs = [(q_frame(q, show_hook=True), max(2.5, dur(vh, 0.5)), vh),
