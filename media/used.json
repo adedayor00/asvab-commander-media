@@ -63,6 +63,10 @@
   {
    "date": "2026-12-24",
    "text": "Holidays pause the calendar, not the goal. Thirty minutes still counts."
+  },
+  {
+   "date": "2026-12-25",
+   "text": "The best gift you can give your future self is 30 minutes today."
   }
  ],
  "questions": [
@@ -737,6 +741,48 @@
    "subject": "ELECTRONICS INFORMATION",
    "question": "A 24-volt circuit has a total resistance of 8 ohms. If the voltage is DOUBLED and the resistance stays the same, what is the new current?",
    "answer": "C) 6 amps"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A soldier drives 200 miles: 160 on the highway at 32 miles per gallon and 40 in town at 20 miles per gallon. Gas costs $3.20 a gallon. What does the gas for the trip cost?",
+   "answer": "B) $22.40"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "IMPARTIAL most nearly means:\n\n\"The drill sergeant was impartial; every recruit got the same treatment.\"",
+   "answer": "B) Fair and unbiased"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "Solve for x:\n\n√(2x + 7) = x + 2",
+   "answer": "B) x = 1"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"In cold weather, soldiers dress in layers and remove one before they start sweating during hard work. Wet clothing loses much of its ability to hold heat, so a sweat-soaked uniform can leave a soldier dangerously cold once the work stops.\"\n\nWhy do soldiers remove a layer before they sweat?",
+   "answer": "B) To keep clothes dry so they hold heat"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "A straw in a glass of water looks bent where it enters the water. Light changing direction as it passes from air into water is called:",
+   "answer": "B) Refraction"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "21",
+   "subject": "AUTO & SHOP INFORMATION",
+   "question": "In a four-stroke gasoline engine, during which stroke does the burning fuel push the piston down and turn the crankshaft?",
+   "answer": "C) Power"
   }
  ]
 }
