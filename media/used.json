@@ -67,6 +67,10 @@
   {
    "date": "2026-12-25",
    "text": "The best gift you can give your future self is 30 minutes today."
+  },
+  {
+   "date": "2026-12-26",
+   "text": "The uniform comes later. The discipline starts tonight."
   }
  ],
  "questions": [
@@ -783,6 +787,48 @@
    "subject": "AUTO & SHOP INFORMATION",
    "question": "In a four-stroke gasoline engine, during which stroke does the burning fuel push the piston down and turn the crankshaft?",
    "answer": "C) Power"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A platoon has 40 soldiers. 60% pass the PT test on the first try. Of those who fail, 3/4 pass on the retest. How many soldiers still have NOT passed?",
+   "answer": "A) 4"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "RETICENT most nearly means:\n\n\"The reticent recruit rarely spoke during chow.\"",
+   "answer": "B) Reserved"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "The sum of three consecutive EVEN integers is 78. What is the product of the smallest and the largest?",
+   "answer": "C) 672"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Before a convoy departs, each driver gets a strip map showing the route, checkpoints and rally points. If radio contact is lost, drivers can still reach the next rally point on their own.\"\n\nWhat is the main purpose of the strip map?",
+   "answer": "B) To keep drivers moving if comms fail"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "At high altitude, water boils at a LOWER temperature than at sea level. Why?",
+   "answer": "B) Air pressure is lower"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "21",
+   "subject": "MECHANICAL COMPREHENSION",
+   "question": "In a hydraulic jack, the small piston has an area of 2 sq in and the large piston has an area of 50 sq in. A 40-lb force on the small piston can lift how much on the large piston?",
+   "answer": "C) 1,000 lb"
   }
  ]
 }
