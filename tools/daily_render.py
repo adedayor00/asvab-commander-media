@@ -14,6 +14,8 @@ SR = 24000
 TMP = os.path.join(OUT, '_tmp'); os.makedirs(TMP, exist_ok=True)
 
 try:
+    import torch
+    if not hasattr(torch.jit, 'script'): torch.jit.script = lambda f=None, *a, **k: f  # torch>=2.16 compat
     import espeakng_loader as e
     from phonemizer.backend.espeak.wrapper import EspeakWrapper
     EspeakWrapper.set_library(e.get_library_path()); EspeakWrapper.set_data_path(e.get_data_path())
