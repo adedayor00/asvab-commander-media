@@ -87,6 +87,10 @@
   {
    "date": "2026-12-30",
    "text": "Halfway through the week is no reason to slow down. Get your 30 minutes in."
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Finish the year with one more rep, not one more excuse."
   }
  ],
  "questions": [
@@ -1013,6 +1017,48 @@
    "subject": "ELECTRONICS INFORMATION",
    "question": "A 9-volt battery is connected to a single 3-ohm resistor. How much POWER does the resistor use?",
    "answer": "C) 27 watts"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A recruit earns $2,400 a month. Each month he saves 15% of his pay PLUS an extra $90. How much does he save in 6 months?",
+   "answer": "C) $2,700"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "RESOLUTE most nearly means:\n\n\"The resolute recruit kept his promise to study every single day.\"",
+   "answer": "A) Firm in purpose"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "If x² − 5x + 6 = 0, what is the SUM of the two solutions?",
+   "answer": "C) 5"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"After a training exercise, many units hold an after-action review. Leaders ask what was supposed to happen, what actually happened, and why. The goal is not to assign blame, but to find what to keep doing and what to change next time.\"\n\nThe main purpose of the review is to:",
+   "answer": "B) Improve the next performance"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "Which layer of the Earth is made mostly of LIQUID metal?",
+   "answer": "C) Outer core"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "21",
+   "subject": "AUTO & SHOP INFORMATION",
+   "question": "A mechanic needs to measure the diameter of a crankshaft journal to the nearest 0.001 inch. Which tool should he use?",
+   "answer": "B) Micrometer"
   }
  ]
 }
