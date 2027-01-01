@@ -91,6 +91,10 @@
   {
    "date": "2026-12-31",
    "text": "Finish the year with one more rep, not one more excuse."
+  },
+  {
+   "date": "2027-01-01",
+   "text": "New year. Same mission. Thirty minutes a day until test day."
   }
  ],
  "questions": [
@@ -1059,6 +1063,48 @@
    "subject": "AUTO & SHOP INFORMATION",
    "question": "A mechanic needs to measure the diameter of a crankshaft journal to the nearest 0.001 inch. Which tool should he use?",
    "answer": "B) Micrometer"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "On January 1, a recruit does 20 push-ups. Each day after that, he does 3 MORE than the day before. How many push-ups does he do in TOTAL over the first 10 days?",
+   "answer": "C) 335"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "DILIGENT most nearly means:\n\n\"The diligent recruit reviewed her notes every night before lights out.\"",
+   "answer": "A) Hardworking"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "An equilateral triangle has a perimeter of 36 inches. What is its AREA?",
+   "answer": "B) 36√3 sq in"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"Many people set big goals on January 1. Leaders often advise breaking a big goal into small daily tasks. A goal like 'get fit' is hard to track, but 'run two miles every morning' can be checked off each day. Small tasks build habits and make progress easy to see.\"\n\nWhy does the passage recommend small daily tasks?",
+   "answer": "D) They can be tracked and build habits"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "Earth takes about 365¼ days to orbit the Sun. That extra ¼ day each year is the reason we have:",
+   "answer": "C) Leap years"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "21",
+   "subject": "MECHANICAL COMPREHENSION",
+   "question": "Gear A (20 teeth) drives Gear B (40 teeth), which drives Gear C (10 teeth). Gear A turns CLOCKWISE at 60 RPM. How does Gear C turn?",
+   "answer": "A) 120 RPM clockwise"
   }
  ]
 }
