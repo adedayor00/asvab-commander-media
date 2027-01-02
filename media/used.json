@@ -95,6 +95,10 @@
   {
    "date": "2027-01-01",
    "text": "New year. Same mission. Thirty minutes a day until test day."
+  },
+  {
+   "date": "2027-01-02",
+   "text": "The weekend is where discipline proves it's real."
   }
  ],
  "questions": [
@@ -1105,6 +1109,48 @@
    "subject": "MECHANICAL COMPREHENSION",
    "question": "Gear A (20 teeth) drives Gear B (40 teeth), which drives Gear C (10 teeth). Gear A turns CLOCKWISE at 60 RPM. How does Gear C turn?",
    "answer": "A) 120 RPM clockwise"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "11",
+   "subject": "ARITHMETIC REASONING",
+   "question": "A soldier pays $87.50 for 3 cases of water at $6.50 each and 4 boxes of batteries. How much does ONE box of batteries cost?",
+   "answer": "B) $17.00"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "13",
+   "subject": "WORD KNOWLEDGE",
+   "question": "BELLIGERENT most nearly means:\n\n\"The belligerent recruit argued with everyone in his squad.\"",
+   "answer": "A) Hostile"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "15",
+   "subject": "MATH KNOWLEDGE",
+   "question": "A circle has a DIAMETER of 10 inches. What is its AREA?",
+   "answer": "B) 25π sq in"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "17",
+   "subject": "PARAGRAPH COMPREHENSION",
+   "question": "\"During water training, soldiers use a buddy system. Each soldier keeps track of one partner and checks on them at set times. If anyone goes missing, the problem is noticed within minutes instead of at the end of the day.\"\n\nThe main benefit of the buddy system is that:",
+   "answer": "C) Problems are noticed quickly"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "19",
+   "subject": "GENERAL SCIENCE",
+   "question": "Which vitamin does the human body make in the skin when it is exposed to SUNLIGHT?",
+   "answer": "C) Vitamin D"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "21",
+   "subject": "ELECTRONICS INFORMATION",
+   "question": "A 12-volt battery is connected to a circuit that draws 3 amps. What is the total RESISTANCE of the circuit?",
+   "answer": "B) 4 ohms"
   }
  ]
 }
